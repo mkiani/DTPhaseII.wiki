@@ -5,17 +5,18 @@ Login to:
 ssh dtdqm@dtsx5-02.cern.ch
 passwd: **To***18
 bash
+cd /from01/dtdqm/dtupy/test/
 ```
 
 source the following scripts:
 
 ```
-source /from01/dtdqm/dtupy/test/env_Alvaro.sh
-source /from01/dtdqm/dtupy/test/env_Andrea.sh 
+source env_Alvaro.sh
+source env_Andrea.sh 
 ```
 run the following scripts:
 ```
-python /from01/dtdqm/dtupy/test/scripts/2018_tdc.py
+python scripts/2018_tdc.py
 ```
 Open a new terminal, login to same machine and go to:
 ```
