@@ -12,7 +12,6 @@ source the following scripts:
 ```
 source /from01/dtdqm/dtupy/test/env_Alvaro.sh
 source /from01/dtdqm/dtupy/test/env_Andrea.sh 
-
 ```
 
 
