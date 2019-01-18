@@ -1,4 +1,6 @@
-**Data Taking New Electronics Setup**
+**Configuring the new evaluation board**
+---
+
 Login to:
 
 ```
@@ -13,11 +15,16 @@ source the following scripts:
 ```
 source env_Alvaro.sh
 source env_Andrea.sh 
+source /from01/triossi/tm7_2_2_0_pre2/tests/env.sh
 ```
 run the following scripts:
 ```
-python scripts/2018_tdc.py
+python scripts/2018_tm7_unmask.py
 ```
+
+**OLD SETUP**
+---
+
 Open a new terminal, login to same machine and go to:
 ```
 cd /home/runs/
