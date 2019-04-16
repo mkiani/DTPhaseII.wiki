@@ -25,11 +25,11 @@ Also you have to configure the ab7 board:
 
 from the cms network:
 
-ssh dtdqm@vmepc-s2g16-11-01
+```ssh dtdqm@vmepc-s2g16-11-01
 
 source ~dtdqm/phase2/dtupy/env.sh
 dtu.py ab7config --key=ab7_slice
-dtu.py ab7start --key=ab7_slice
+dtu.py ab7start --key=ab7_slice '''
 
 **OLD SETUP**
 ---
