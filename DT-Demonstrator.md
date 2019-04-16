@@ -19,8 +19,17 @@ source /from01/triossi/tm7_2_2_0_pre2/tests/env.sh
 ```
 run the following scripts:
 ```
-python scripts/2018_tm7_unmask.py
+python scripts/2018_tm7_unmask2.py
 ```
+Also you have to configure the ab7 board:
+
+from the cms network:
+
+ssh dtdqm@vmepc-s2g16-11-01
+
+source ~dtdqm/phase2/dtupy/env.sh
+dtu.py ab7config --key=ab7_slice
+dtu.py ab7start --key=ab7_slice
 
 **OLD SETUP**
 ---
